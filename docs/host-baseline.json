@@ -1,0 +1,424 @@
+{
+  "foundationModels": {
+    "availability": "unavailable(modelNotReady)",
+    "capabilities": {
+      "guidedGeneration": true,
+      "reasoning": false,
+      "toolCalling": true,
+      "vision": true
+    },
+    "contextSize": 0,
+    "fmLicenseExitCode": 0,
+    "fmLicenseStatus": "Agreed to license FM1 version 1.1 on Dec 6, 2026 at 23:12.",
+    "fmModelsExitCode": 1,
+    "fmModelsOutput": "Apple Foundation Models\n  \u2717 system  (modelNotReady)\n  \u2717 pcc     (Private Cloud Compute is not available in this context. Please use the Terminal app.)",
+    "isAvailable": false,
+    "modelProbe": {
+      "contextSize": null,
+      "generation": {
+        "inputTokenCount": null,
+        "outputText": null,
+        "outputTokenCount": null,
+        "reason": "unavailable(modelNotReady)",
+        "status": "skipped",
+        "ttftMs": null,
+        "wallTimeMs": null
+      },
+      "imageTokenCounts": [
+        {
+          "baselineTextTokens": null,
+          "dimensionPx": 64,
+          "imageTokenDelta": null,
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "totalPromptTokens": null
+        },
+        {
+          "baselineTextTokens": null,
+          "dimensionPx": 128,
+          "imageTokenDelta": null,
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "totalPromptTokens": null
+        },
+        {
+          "baselineTextTokens": null,
+          "dimensionPx": 256,
+          "imageTokenDelta": null,
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "totalPromptTokens": null
+        },
+        {
+          "baselineTextTokens": null,
+          "dimensionPx": 372,
+          "imageTokenDelta": null,
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "totalPromptTokens": null
+        },
+        {
+          "baselineTextTokens": null,
+          "dimensionPx": 512,
+          "imageTokenDelta": null,
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "totalPromptTokens": null
+        },
+        {
+          "baselineTextTokens": null,
+          "dimensionPx": 1024,
+          "imageTokenDelta": null,
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "totalPromptTokens": null
+        }
+      ],
+      "reason": "unavailable(modelNotReady)",
+      "status": "skipped",
+      "textTokenCounts": [
+        {
+          "characterCount": 142,
+          "label": "short",
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "tokenCount": null
+        },
+        {
+          "characterCount": 2272,
+          "label": "approx_500_tokens",
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "tokenCount": null
+        },
+        {
+          "characterCount": 6167,
+          "label": "approx_1400_tokens",
+          "latencyMs": null,
+          "reason": "unavailable(modelNotReady)",
+          "status": "unmeasured",
+          "tokenCount": null
+        }
+      ]
+    },
+    "normalizedContextSize": null,
+    "supportedLanguages": [
+      "da",
+      "de",
+      "en",
+      "en-AU",
+      "en-GB",
+      "en-IN",
+      "es",
+      "es-419",
+      "es-US",
+      "fr",
+      "fr-CA",
+      "it",
+      "ja",
+      "ko",
+      "nb",
+      "nl",
+      "pt",
+      "pt-PT",
+      "sv",
+      "tr",
+      "vi",
+      "zh",
+      "zh-HK",
+      "zh-TW"
+    ],
+    "supportsCurrentLocale": true,
+    "supportsEnUS": true,
+    "supportsJaJP": true,
+    "unavailableReason": "modelNotReady",
+    "variant": ""
+  },
+  "generatedAt": "2026-12-19T15:50:47Z",
+  "host": {
+    "architecture": "arm64",
+    "osBuild": "26B131",
+    "osVersion": "27.2.1",
+    "productName": "macOS"
+  },
+  "schemaVersion": "1.0.0",
+  "skippedItems": [
+    {
+      "item": "modelProbe",
+      "reason": "unavailable(modelNotReady)",
+      "section": "foundationModels",
+      "status": "skipped"
+    },
+    {
+      "item": "textTokenCounts[short, approx_500_tokens, approx_1400_tokens]",
+      "reason": "unavailable(modelNotReady)",
+      "section": "foundationModels",
+      "status": "unmeasured"
+    },
+    {
+      "item": "imageTokenCounts[64px, 128px, 256px, 372px, 512px, 1024px]",
+      "reason": "unavailable(modelNotReady)",
+      "section": "foundationModels",
+      "status": "unmeasured"
+    },
+    {
+      "item": "LanguageModelSession.generation",
+      "reason": "unavailable(modelNotReady)",
+      "section": "foundationModels",
+      "status": "skipped"
+    }
+  ],
+  "speech": {
+    "assetInstall": {
+      "locales": [
+        {
+          "durationMs": 46.998,
+          "error": null,
+          "locale": "ja_JP",
+          "outcome": "already_installed",
+          "requestCreated": false,
+          "resolvedLocale": "ja_JP",
+          "statusAfter": "installed",
+          "statusBefore": "installed"
+        },
+        {
+          "durationMs": 3.942,
+          "error": null,
+          "locale": "en_US",
+          "outcome": "already_installed",
+          "requestCreated": false,
+          "resolvedLocale": "en_US",
+          "statusAfter": "installed",
+          "statusBefore": "installed"
+        }
+      ],
+      "status": "completed"
+    },
+    "benchmark": {
+      "audioDurationMs": 7264.082,
+      "error": null,
+      "expectedText": "\u30ca\u30f3\u30d0\u30fc\u30ba\u3092\u524d\u306b\u51fa\u3057\u3066\u3001\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\u3092\u68d2\u30b0\u30e9\u30d5\u306b\u5909\u3048\u3066\u304b\u3089\u51e1\u4f8b\u3092\u53f3\u306b\u914d\u7f6e\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+      "finalMs": 7397.835,
+      "finalResultCount": 1,
+      "firstPartialMs": 1104.268,
+      "postAudioEndFinalMs": 122.778,
+      "prepareMs": 42.348,
+      "reason": null,
+      "status": "completed",
+      "transcript": "\u30ca\u30f3\u30d0\u30fc\u30ba\u3092\u524d\u306b\u51fa\u3057\u3066\u3001\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\u3092\u68d2\u30b0\u30e9\u30d5\u306b\u5909\u3048\u3066\u304b\u3089\u5224\u4f8b\u3092\u53f3\u306b\u914d\u7f6e\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+      "voiceUsed": "Kyoko (Japanese (Japan))",
+      "volatileResultCount": 43
+    },
+    "enUSStatus": "installed",
+    "installedLocales": [
+      "en_AU",
+      "en_CA",
+      "en_GB",
+      "en_IE",
+      "en_IN",
+      "en_NZ",
+      "en_SG",
+      "en_US",
+      "en_ZA",
+      "ja_JP"
+    ],
+    "isAvailable": true,
+    "jaJPStatus": "installed",
+    "supportedLocales": [
+      "bn_IN",
+      "de_AT",
+      "de_CH",
+      "de_DE",
+      "en_AU",
+      "en_CA",
+      "en_GB",
+      "en_IE",
+      "en_IN",
+      "en_NZ",
+      "en_SG",
+      "en_US",
+      "en_ZA",
+      "es_CL",
+      "es_ES",
+      "es_MX",
+      "es_US",
+      "fr_BE",
+      "fr_CA",
+      "fr_CH",
+      "fr_FR",
+      "gu_IN",
+      "hi_IN",
+      "it_CH",
+      "it_IT",
+      "ja_JP",
+      "kn_IN",
+      "ko_KR",
+      "ks_IN",
+      "mai_IN",
+      "ml_IN",
+      "mr_IN",
+      "mul_IN",
+      "ne_IN",
+      "or_IN",
+      "pa_IN",
+      "pt_BR",
+      "pt_PT",
+      "ta_IN",
+      "te_IN",
+      "ur_IN",
+      "yue_CN",
+      "zh_CN",
+      "zh_HK",
+      "zh_TW"
+    ]
+  },
+  "vision": {
+    "ocrPilot": {
+      "cases": [
+        {
+          "background": "light",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 12,
+          "id": "12pt_1x_light",
+          "imageHeightPx": 276,
+          "imageWidthPx": 520,
+          "latencyMs": 77.384,
+          "normalizedRecall": 0.9865,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "scale": 1
+        },
+        {
+          "background": "dark",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 12,
+          "id": "12pt_1x_dark",
+          "imageHeightPx": 276,
+          "imageWidthPx": 520,
+          "latencyMs": 67.449,
+          "normalizedRecall": 0.973,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u983b\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "scale": 1
+        },
+        {
+          "background": "light",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 12,
+          "id": "12pt_2x_light",
+          "imageHeightPx": 552,
+          "imageWidthPx": 1040,
+          "latencyMs": 91.509,
+          "normalizedRecall": 1,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026Q4 Revenue",
+          "scale": 2
+        },
+        {
+          "background": "dark",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 12,
+          "id": "12pt_2x_dark",
+          "imageHeightPx": 552,
+          "imageWidthPx": 1040,
+          "latencyMs": 96.95,
+          "normalizedRecall": 1,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026Q4 Revenue",
+          "scale": 2
+        },
+        {
+          "background": "light",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 16,
+          "id": "16pt_1x_light",
+          "imageHeightPx": 312,
+          "imageWidthPx": 520,
+          "latencyMs": 69.142,
+          "normalizedRecall": 1,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026Q4 Revenue",
+          "scale": 1
+        },
+        {
+          "background": "dark",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 16,
+          "id": "16pt_1x_dark",
+          "imageHeightPx": 312,
+          "imageWidthPx": 520,
+          "latencyMs": 67.485,
+          "normalizedRecall": 1,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "scale": 1
+        },
+        {
+          "background": "light",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 16,
+          "id": "16pt_2x_light",
+          "imageHeightPx": 624,
+          "imageWidthPx": 1040,
+          "latencyMs": 92.266,
+          "normalizedRecall": 1,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "scale": 2
+        },
+        {
+          "background": "dark",
+          "error": null,
+          "expectedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e: \u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e: \u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "fontSizePt": 16,
+          "id": "16pt_2x_dark",
+          "imageHeightPx": 624,
+          "imageWidthPx": 1040,
+          "latencyMs": 97.153,
+          "normalizedRecall": 1,
+          "observationCount": 6,
+          "recognizedText": "\u30d5\u30a1\u30a4\u30eb Export CSV\n\u30b0\u30e9\u30d5\u306e\u7a2e\u985e\uff1a\u68d2\u30b0\u30e9\u30d5\n\u51e1\u4f8b\u306e\u914d\u7f6e\uff1a\u53f3\u5074\n\u691c\u7d22 Filter Results\n\u4fdd\u5b58\u3057\u3066\u9589\u3058\u308b Save\n\u58f2\u4e0a\u9ad8 2026 Q4 Revenue",
+          "scale": 2
+        }
+      ],
+      "reason": null,
+      "recognitionLanguages": [
+        "ja-JP",
+        "en-US"
+      ],
+      "recognitionLevel": "accurate",
+      "status": "completed",
+      "summary": {
+        "caseCount": 8,
+        "completedCount": 8,
+        "meanLatencyMs": 82.417,
+        "meanRecall": 0.9949,
+        "meanRecall1x12pt": 0.9798,
+        "meanRecall1x16pt": 1,
+        "meanRecall2x": 1,
+        "minRecall": 0.973,
+        "p50LatencyMs": 84.447,
+        "p95LatencyMs": 97.082,
+        "passesM8bRecallGateAllCases": true,
+        "t7FallbackRecommended": false,
+        "warmupLatencyMs": 275.078
+      },
+      "usesLanguageCorrection": true
+    }
+  }
+}

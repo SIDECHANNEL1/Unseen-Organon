@@ -1,0 +1,113 @@
+# Birkin Project Specification (.birkin/config.yaml)
+# Enforced mechanically by Birkin across CLI, git hooks, CI, Claude Code, and Hermes.
+version: 1
+project:
+  name: unseen-organon
+  languages: []
+  exclude_globs:
+  - .git/**
+  - '**/.git/**'
+  - '**/.venv/**'
+  - '**/venv/**'
+  - '**/node_modules/**'
+  - '**/target/**'
+  - '**/.lake/**'
+  - '**/dist/**'
+  - '**/build/**'
+  - '**/__pycache__/**'
+  - '**/*.pyc'
+  - '**/.pytest_cache/**'
+  - '**/.ruff_cache/**'
+  - '**/*.egg-info/**'
+  - '**/.birkin/ledger/**'
+orientation:
+  entry_docs:
+  - AGENTS.md
+  max_entry_doc_lines: 180
+  verify_markdown_links: true
+  required_docs: []
+  require_committed_spec: true
+  max_review_age_days: 90
+architecture:
+  layers: []
+  forbidden_imports: []
+  max_file_lines: 600
+  file_line_exemptions:
+  - '**/tests/**'
+  - '**/__tests__/**'
+  - '**/fixture/**'
+  - '**/fixtures/**'
+  - '**/generated/**'
+  - '**/*_test.go'
+  - '**/test_*.py'
+  - '**/*_test.py'
+  - '**/*.test.js'
+  - '**/*.spec.js'
+  - '**/*.test.jsx'
+  - '**/*.spec.jsx'
+  - '**/*.test.ts'
+  - '**/*.spec.ts'
+  - '**/*.test.tsx'
+  - '**/*.spec.tsx'
+  - '**/tests.rs'
+  - '**/*_test.rs'
+  - '**/*_tests.rs'
+verify:
+  commands:
+    - name: swift-build-release
+      cmd: 'PL=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationModelsMacros.dylib; if [ -f "$PL" ]; then swift build -c release -Xswiftc -load-plugin-library -Xswiftc "$PL"; else swift build -c release; fi'
+      kind: custom
+      timeout_seconds: 300
+    - name: baseline-json-valid
+      cmd: "python3 -m json.tool docs/host-baseline.json >/dev/null"
+      kind: custom
+      timeout_seconds: 30
+  check_ci_parity: true
+invariants:
+  forbid_secrets: true
+  secret_exempt_globs:
+  - tests/**
+  - '**/*_test.*'
+  - '**/*.test.*'
+  english_prose_only: false
+  prose_exempt_globs: []
+  forbid_debug_leftovers: false
+  custom_regex_rules: []
+semantic:
+  enabled: false
+  base_url: http://127.0.0.1:3425/v1
+  api_key_env: BIRKIN_SEMANTIC_API_KEY
+  model: auto/gemini-3.8-flash
+  timeout_seconds: 15.0
+  max_diff_chars: 24000
+  rules_dir: .birkin/rules
+  rules: []
+telemetry:
+  enabled: true
+  ledger_path: null
+  thrash_threshold: 3
+  thrash_window_minutes: 30
+  stale_rule_min_runs: 20
+proofs:
+  emit_path: null
+  timeout_seconds: 120
+  memory_limit_mb: 4096
+  require_zero_sorry: true
+  require_standard_axioms_only: true
+  prove_architecture: true
+  require_bound_specs: false
+  state_machines: []
+  policies: []
+  lean_projects: []
+  ui_uniformity: null
+  data_relations: null
+  falsify: null
+workflow:
+  enabled_contracts: []
+  require_plan_receipt: false
+  toolchain_pin_files: []
+  exclude_whitelist_path: null
+  test_runners: []
+  service_build_guards: []
+  delivery_mode: null
+  protected_branches: []
